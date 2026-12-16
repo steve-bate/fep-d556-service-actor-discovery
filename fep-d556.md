@@ -1,7 +1,7 @@
 ---
 slug: "d556"
 type: implementation
-authors: Steve Bate <svc-fep@stevebate.net>
+authors: Steve Bate <fep@stevebate.net>
 status: FINAL
 dateFinalized: 2025-03-15
 discussionsTo: https://github.com/steve-bate/fep-d556-service-actor-discovery/issues
